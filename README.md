@@ -50,8 +50,8 @@ specific XNA features, see
 
 Current release: **0.1.0** (pre-1.0; see [`CHANGELOG.md`](CHANGELOG.md) for what the release
 contains and [`docs/releasing.md`](docs/releasing.md) for how versions are managed). The
-development branch requires **CNA 0.2.0** and **sharp-runtime 0.2.0**, plus **easy-gl 0.1.1** and
-**meta-gl 0.4.1** when a GL-family renderer is selected; configuration checks those versions and
+development branch requires **CNA 0.3.0** and **sharp-runtime 0.2.0**, plus **easy-gl 0.1.2** and
+**meta-gl 0.4.2** when a GL-family renderer is selected; configuration checks those versions and
 stops with the `git checkout` to run if a sibling declares another one
 (`cmake/CnaTemplateDependencies.cmake`; the exact commits are in `dependencies.lock`). Compiled
 code reads the template's own version from `CnaTemplate::getVersionString()` in
